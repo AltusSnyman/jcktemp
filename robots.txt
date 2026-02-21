@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jclprojects.co.nz/sitemap.xml
